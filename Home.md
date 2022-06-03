@@ -6,4 +6,4 @@ All experiment start at Research.py
 
 Code Proudly wroten in Vim😎
 
-Oh, Don't be Strange if you see the contributor is 'root', I(UEFI-code) just forgot to set the git.config at the begin AHaHa! So the 'root' is me ... And 'KawaiiUEFI' is my another account that useless now.
+Oh, Don't be Strange if you see the contributor is 'root', I(UEFI-code) just forgot to set the git.config at the begin AHaHa! So the 'root' is me ... And 'KawaiiUEFI' is me too, that's my previous account but useless now.
