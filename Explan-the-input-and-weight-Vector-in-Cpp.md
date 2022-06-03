@@ -1,4 +1,4 @@
-Let's see the following code (From Microsoft's Repo)
+Let's see the following code (From [Microsoft's Repo](https://github.com/microsoft/AI-System/tree/main/Labs/BasicLabs/Lab3))
 
 ![image](https://user-images.githubusercontent.com/74940000/171846695-eab51411-ac3d-4522-96ca-86cd4c01391f.png)
 
