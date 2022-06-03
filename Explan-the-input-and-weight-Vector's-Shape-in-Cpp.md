@@ -14,6 +14,6 @@ weights.size(1) = 10 = SynapseEachNeuron?
 
 Let's See the Experiment Result:
 
-<img width="1212" alt="image" src="https://user-images.githubusercontent.com/74940000/171863304-18614d23-05ff-4f49-9383-d8c933c45554.png">
+<img width="1203" alt="image" src="https://user-images.githubusercontent.com/74940000/171863787-a0a6abe6-79bd-4e76-b2ca-9f634d12fcb2.png">
 
 My Guess is Right!😎
