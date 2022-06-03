@@ -1,3 +1,5 @@
+Let's see the following code (From Microsoft's Repo)
+
 ![image](https://user-images.githubusercontent.com/74940000/171846695-eab51411-ac3d-4522-96ca-86cd4c01391f.png)
 
 In the following code, for example Batch size is 4, Neuro Number is 5, Synapse each Neuron is 10, is:
