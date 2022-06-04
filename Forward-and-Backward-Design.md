@@ -34,4 +34,4 @@ for(int i=0; i < weights.size(0) * weights.size(1); i++)
 
 Wow, the input and weights just backup the privious data.
 
-So what did it play?
+But how grad_weights work?
