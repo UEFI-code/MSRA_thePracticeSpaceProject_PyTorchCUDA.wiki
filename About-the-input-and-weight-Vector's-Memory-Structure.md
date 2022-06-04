@@ -1,4 +1,4 @@
-The code in myLearn.cpp, we can see the 'input.data<scalar_t>()', 'weights.data<scalar_t>()', and this is a scalar_t* pointer type, So what is that Memory's Structure?
+The code in myLinearGPU.cu, we can see the 'input.data<scalar_t>()', 'weights.data<scalar_t>()', and this is a scalar_t* pointer type, So what is that Memory's Structure?
 
 Maybe input.data memory Pure Linear like [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]? 
 
