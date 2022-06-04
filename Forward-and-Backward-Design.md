@@ -1,4 +1,4 @@
-<img width="722" alt="image" src="https://user-images.githubusercontent.com/74940000/171988974-9105ce47-f5c7-4c1c-a6a3-3f7d89d3c335.png">
+<img width="833" alt="image" src="https://user-images.githubusercontent.com/74940000/171989019-a2a0b721-97eb-41fb-b905-4f59c6228523.png">
 
 Backward is quiet Hard than Forward!
 
