@@ -37,3 +37,7 @@ The last line output from PyTorch is grad_output.
 Wow, the input and weights just backup the privious data.
 
 But how grad_weights work? I'll dump it to see.
+
+<img width="1131" alt="image" src="https://user-images.githubusercontent.com/74940000/171988739-868eff3e-94a0-4165-ae35-5616c5c6663b.png">
+
+Even more strange!
