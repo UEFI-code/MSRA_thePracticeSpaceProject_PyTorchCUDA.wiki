@@ -32,6 +32,8 @@ for(int i=0; i < weights.size(0) * weights.size(1); i++)
 
 <img width="1416" alt="image" src="https://user-images.githubusercontent.com/74940000/171987677-43e9314c-f435-4cbd-b7f2-68f7ba182ea2.png">
 
+The last line output from PyTorch is grad_output.
+
 Wow, the input and weights just backup the privious data.
 
 But how grad_weights work? I'll dump it to see.
