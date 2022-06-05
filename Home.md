@@ -10,3 +10,6 @@ Oh, Don't be Strange if you see the contributor is 'root', I(UEFI-code) just for
 
 # Research Log
 
+0. [I want to build the CUDA extension but have no GPU](https://github.com/UEFI-code/MSRA_thePracticeSpaceProject_PyTorchCUDA/wiki/About-the-No-GPU-Build-Hack-in-PyTorch)
+
+1. [I want to know the tensor's shape in C++](https://github.com/UEFI-code/MSRA_thePracticeSpaceProject_PyTorchCUDA/wiki/About-the-No-GPU-Build-Hack-in-PyTorch)
