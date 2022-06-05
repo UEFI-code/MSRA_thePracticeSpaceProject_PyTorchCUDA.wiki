@@ -46,7 +46,7 @@ The memory structure is float linear array, and my Guess is right😎
 
 But wait, what is AT_DISPATCH_FLOATING_TYPES?
 
-After Read the PyTorch's Document, I think AT_DISPATCH_FLOATING_TYPES influence the scalar_t type.
+After Read the PyTorch's Document, I think AT_DISPATCH_FLOATING_TYPES influence the "scalar_t" type.
 
 So, the code also can write like:
 
