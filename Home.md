@@ -21,3 +21,5 @@ Oh, Don't be Strange if you see the contributor is 'root', I(UEFI-code) just for
 4. [I need solve bug in CPU inference](https://github.com/UEFI-code/MSRA_thePracticeSpaceProject_PyTorchCUDA/wiki/Tensor-pointer-at-CPU-Inference)
 
 5. [I introduced myKakuritsu Activation Method in Linear](https://github.com/UEFI-code/MSRA_thePracticeSpaceProject_PyTorchCUDA/wiki/About-myKakuritsu-Activation)
+
+X. [My Project Report😎](https://github.com/UEFI-code/MSRA_thePracticeSpaceProject_PyTorchCUDA/wiki/Project-Report)
