@@ -18,11 +18,11 @@
 
 PyTorch的算子插件可访问每个Tensor的内（显）存，内存的分布如图所示，已知神经元数量CellNum，「神经元编号CellID，批次编号BatchID，神经元突触编号i」统一从0开始数，可知：
 
-神经元突触权重的内存地址 = CellID * n + i
+神经元突触权重的内存地址（偏移量）= CellID * n + i
 
-突触输入数据的内存地址 = BatchID * n + i
+突触输入数据的内存地址（偏移量）= BatchID * n + i
 
-神经元输出数据的内存地址 = BatchID * CellNum + CellID
+神经元输出数据的内存地址（偏移量）= BatchID * CellNum + CellID
 
 ## 反向传播
 
