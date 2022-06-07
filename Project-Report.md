@@ -100,10 +100,10 @@ cd .. && python3 Research_Kakuritsu_Forward.py
 
 请修改Research_Kakuritsu_Forward.py代码以选择CPU或CUDA方式推理
 
-|||
+|||||
 |---------------|---------------------------|
 | 实现方式| &nbsp; &nbsp; &nbsp; &nbsp; 性能评测（神经元数为5）| 性能评测（神经元数50）| 性能评测（神经元数为500）|
-|<br/> <br/>CPU only<br/> <br/>&nbsp;|&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
-|<br/> <br/>With CUDA<br/> <br/>&nbsp;||
-||||
+|<br/> <br/>CPU only<br/> <br/>&nbsp;|&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|||
+|<br/> <br/>With CUDA<br/> <br/>&nbsp;||||
+|||||
 
