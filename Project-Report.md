@@ -78,7 +78,7 @@ python3 setup.py install
 cd .. && python3 Research_myLinear_Forward.py
 ```
 
-请修改Research_myLinear_Forward.py代码以选择CPU或CUDA方式推理
+请修改Research_myLinear_Forward.py代码以设定推理硬件、Batchsize、神经元数量
 
 |||||
 |---------------|---------------------------|---------------------------|---------------------------|
@@ -98,7 +98,7 @@ python3 setup.py install
 cd .. && python3 Research_Kakuritsu_Forward.py
 ```
 
-请修改Research_Kakuritsu_Forward.py代码以选择CPU或CUDA方式推理
+请修改Research_Kakuritsu_Forward.py代码以设定推理硬件、Batchsize、神经元数量
 
 |||||
 |---------------|---------------------------|---------------------------|---------------------------|
