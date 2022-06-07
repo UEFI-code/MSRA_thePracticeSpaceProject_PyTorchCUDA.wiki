@@ -67,11 +67,20 @@ GPU的串行处理能力比CPU弱吗？弱在哪？指令集少还是算的慢�
 
 ## 实验结果
 
-### myLinear
+### myLinear前向传播实验
+
+代码位置：`ROOT/Research_myLinear_Forward.py`
+
+运行命令：
+```
+cd myLinear_CUDA_backend
+python3 setup.py install
+cd .. && python3 Research_myLinear_Forward.py
+```
 
 |||
 |---------------|---------------------------|
-| 实现方式（Linear层为例）| &nbsp; &nbsp; &nbsp; &nbsp; 性能评测 |
+| 实现方式| &nbsp; &nbsp; &nbsp; &nbsp; 性能评测 |
 |<br/> <br/>CPU only<br/> <br/>&nbsp;|&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 |<br/> <br/>With CUDA<br/> <br/>&nbsp;||
 ||||
