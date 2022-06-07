@@ -64,3 +64,14 @@ GPU的串行处理能力比CPU弱吗？弱在哪？指令集少还是算的慢�
 ||深度学习框架<br>python包名称及版本|Python 3.8<br>PyTorch 1.7.0|
 ||CUDA版本|10.1|
 ||||
+
+## 实验结果
+
+### myLinear
+
+|||
+|---------------|---------------------------|
+| 实现方式（Linear层为例）| &nbsp; &nbsp; &nbsp; &nbsp; 性能评测 |
+|<br/> <br/>CPU only<br/> <br/>&nbsp;|&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+|<br/> <br/>With CUDA<br/> <br/>&nbsp;||
+||||
