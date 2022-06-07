@@ -59,8 +59,8 @@ GPU的串行处理能力比CPU弱吗？弱在哪？指令集少还是算的慢�
 ||||
 |--------|--------------|--------------------------|
 |硬件环境|CPU（vCPU数目）|Intel(R) Core(TM) i9-9820X CPU @ 3.30GHz 10核|
-||GPU(型号，数目)||
-|软件环境|OS版本||
-||深度学习框架<br>python包名称及版本||
-||CUDA版本||
+||GPU(型号，数目)|NVIDIA Geforce RTX 2080Ti 1块（4352核）|
+|软件环境|OS版本|Ubuntu 20.04 LTS Desktop|
+||深度学习框架<br>python包名称及版本|Python 3.8<br>PyTorch 1.7.0|
+||CUDA版本|10.1|
 ||||
