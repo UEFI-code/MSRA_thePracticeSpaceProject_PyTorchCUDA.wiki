@@ -78,9 +78,32 @@ python3 setup.py install
 cd .. && python3 Research_myLinear_Forward.py
 ```
 
+请修改Research_myLinear_Forward.py代码以选择CPU或CUDA方式推理
+
 |||
 |---------------|---------------------------|
 | 实现方式| &nbsp; &nbsp; &nbsp; &nbsp; 性能评测 |
 |<br/> <br/>CPU only<br/> <br/>&nbsp;|&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 |<br/> <br/>With CUDA<br/> <br/>&nbsp;||
 ||||
+
+### myKakuritsu前向传播实验
+
+代码位置：`ROOT/Research_Kakuritsu_Forward.py`
+
+运行命令：
+```
+cd myKakuritsu_Linear_backend
+python3 setup.py install
+cd .. && python3 Research_Kakuritsu_Forward.py
+```
+
+请修改Research_Kakuritsu_Forward.py代码以选择CPU或CUDA方式推理
+
+|||
+|---------------|---------------------------|
+| 实现方式| &nbsp; &nbsp; &nbsp; &nbsp; 性能评测 |
+|<br/> <br/>CPU only<br/> <br/>&nbsp;|&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
+|<br/> <br/>With CUDA<br/> <br/>&nbsp;||
+||||
+
