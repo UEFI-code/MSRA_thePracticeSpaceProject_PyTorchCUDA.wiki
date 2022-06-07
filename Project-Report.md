@@ -83,8 +83,8 @@ cd .. && python3 Research_myLinear_Forward.py
 |||
 |---------------|---------------------------|
 | 实现方式| &nbsp; &nbsp; &nbsp; &nbsp; 性能评测（神经元数为5）| 性能评测（神经元数50）| 性能评测（神经元数为500）|
-|<br/> <br/>CPU only<br/> <br/>&nbsp;|&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
-|<br/> <br/>With CUDA<br/> <br/>&nbsp;||
+|<br/> <br/>CPU only<br/> <br/>&nbsp;||||
+|<br/> <br/>With CUDA<br/> <br/>&nbsp;||||
 ||||
 
 ### myKakuritsu前向传播实验
