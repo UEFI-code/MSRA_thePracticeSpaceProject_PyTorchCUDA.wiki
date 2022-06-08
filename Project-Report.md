@@ -71,7 +71,7 @@ GPU的串行处理能力比CPU弱吗？弱在哪？指令集少还是算的慢�
 
 代码位置：`ROOT/Research_myLinear_Forward.py`
 
-运行命令：
+运行命令（Benchmark功能只在Linux下可用，如果用Windows请修改Benchmark相关代码）：
 ```
 cd myLinear_CUDA_backend
 python3 setup.py install
@@ -83,7 +83,7 @@ cd .. && python3 Research_myLinear_Forward.py
 |||||
 |---------------|---------------------------|---------------------------|---------------------------|
 | 实现方式| 性能评测（神经元数为5）| 性能评测（神经元数50）| 性能评测（神经元数为500）|
-|<br/> <br/>CPU only<br/> <br/>||||
+|<br/> <br/>CPU only<br/> <br/>|在去除首次运行时间后，9次平均5.33ms|||
 |<br/> <br/>With CUDA<br/> <br/>||||
 |||||
 
@@ -91,7 +91,7 @@ cd .. && python3 Research_myLinear_Forward.py
 
 代码位置：`ROOT/Research_Kakuritsu_Forward.py`
 
-运行命令：
+运行命令（Benchmark功能只在Linux下可用，如果用Windows请修改Benchmark相关代码）：
 ```
 cd myKakuritsu_Linear_backend
 python3 setup.py install
