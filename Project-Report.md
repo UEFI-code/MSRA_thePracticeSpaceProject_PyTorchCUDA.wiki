@@ -67,6 +67,8 @@ GPU的串行处理能力比CPU弱吗？弱在哪？指令集少还是算的慢�
 
 ## 实验结果
 
+本实验中测量的推理时间**不包含Tensor内存拷贝、Python解释过程消耗的时间**
+
 ### myLinear前向传播实验
 
 代码位置：`ROOT/Research_myLinear_Forward.py`
@@ -109,3 +111,6 @@ cd .. && python3 Research_Kakuritsu_Forward.py
 |<br/> <br/>With CUDA<br/> <br/>|去除首次运行时间后，99次平均15.53ms|去除首次运行时间后，99次平均12.78ms|去除首次运行时间后，99次平均16.98ms|
 |||||
 
+## 实验结论
+
+将数据拷贝到显存需要花费时间，初始化GPU及发布指令也需要花费时间。当并发量大时，能体现出GPU的优势。
