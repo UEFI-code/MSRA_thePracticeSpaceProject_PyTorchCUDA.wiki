@@ -22,4 +22,6 @@ Oh, Don't be Strange if you see the contributor is 'root', I(UEFI-code) just for
 
 5. [I introduced myKakuritsu Activation Method in Linear](https://github.com/UEFI-code/MSRA_thePracticeSpaceProject_PyTorchCUDA/wiki/About-myKakuritsu-Activation)
 
+6. [We introduced myConv1D](https://github.com/UEFI-code/MSRA_thePracticeSpaceProject_PyTorchCUDA/wiki/myConv1D-design)
+
 X. [My Project Report😎](https://github.com/UEFI-code/MSRA_thePracticeSpaceProject_PyTorchCUDA/wiki/Project-Report)
